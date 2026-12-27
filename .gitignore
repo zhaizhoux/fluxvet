@@ -1,0 +1,5 @@
+/fluxvet
+*.exe
+*.out
+coverage.txt
+.DS_Store
